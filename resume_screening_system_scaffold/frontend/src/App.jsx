@@ -21,7 +21,7 @@ export default function App() {
     formData.append("resumes", file);
 
     try {
-      const res = await fetch("https://resume-screening-system-2.onrender.com/analyze", {
+      const res = await fetch("https://resume-screening-system-3-uaqj.onrender.com", {
         method: "POST",
         body: formData,
       });
