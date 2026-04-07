@@ -1,0 +1,6 @@
+Flask
+flask-cors
+scikit-learn
+PyPDF2
+Werkzeug
+gunicorn
